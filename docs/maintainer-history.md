@@ -1,6 +1,6 @@
 # Maintainer history (moved from CLAUDE.md, 2026-12-22)
 
-What CLAUDE.md held until 2026-12-22, unchanged. It is a record, not instructions: "this session", versions and pins describe the day they were written. The rules that still hold are in [CLAUDE.md](../CLAUDE.md); the decisions are in [adr/](adr/). Known to be wrong today: the ecosystem repository (now kajisho5/Velisa) is not a placeholder; it holds the specs, schemas and registry this Skill follows.
+What CLAUDE.md held until 2026-12-22, unchanged. It is a record, not instructions: "this session", versions and pins describe the day they were written. The rules that still hold are in [AGENTS.md](../AGENTS.md); the decisions are in [adr/](adr/). Known to be wrong today: the ecosystem repository (now kajisho5/Velisa) is not a placeholder; it holds the specs, schemas and registry this Skill follows.
 
 ---
 
