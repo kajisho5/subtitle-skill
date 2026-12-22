@@ -1,3 +1,10 @@
+## v1.1.1 - 2026-12-22
+
+- docs: keep only standing rules in CLAUDE.md and move its history to docs (#58) (faa5d70)
+- docs(readme): give the older en-es OPUS-MT row its own explicit model directory (#57) (61f575d)
+- docs(readme): opus-mt-en-zh is multi-target, list it as not yet supported (#56) (dbf238a)
+- docs(readme): choosing an engine/model for English translation (opt-in, defaults unchanged) (#55) (d75568d)
+
 ## v1.1.0 - 2026-11-21
 
 - feat(render): style presets as data (roadmap step 14) (#54) (0deb85d)
